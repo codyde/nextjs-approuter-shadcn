@@ -1,0 +1,16 @@
+# Keeps Next.js and React on patched releases. Railway's builder refuses to
+# build Next.js versions with critical CVEs, so a stale pin breaks every new
+# deploy of this template.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      next-react:
+        patterns: ["next", "eslint-config-next", "react", "react-dom", "@types/react", "@types/react-dom"]
+        update-types: ["minor", "patch"]
+      everything-else:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
