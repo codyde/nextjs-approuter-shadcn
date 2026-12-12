@@ -17,7 +17,7 @@
     "cn": "^0.5.0",
     "geist": "1.8.2",
     "lucide-react": "^1.62.0",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "radix-ui": "^1.8.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -28,7 +28,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.1",
     "shadcn": "^4.22.1",
     "tailwindcss": "^4",
     "tw-animate-css": "^1.4.0",
